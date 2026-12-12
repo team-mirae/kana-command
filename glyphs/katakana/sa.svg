@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="サ (sa), katakana" color="#15171A">
+<title>サ (sa), katakana</title>
+<g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2">
+<polyline points="14,40 106,40"/>
+<polyline points="36,14 36,74"/>
+<polyline points="78,14 78,68 62,96 38,108"/>
+</g>
+<g fill="currentColor">
+<rect x="8.6" y="34.6" width="10.8" height="10.8"/>
+<rect x="100.6" y="34.6" width="10.8" height="10.8"/>
+<rect x="30.6" y="8.6" width="10.8" height="10.8"/>
+<rect x="30.6" y="68.6" width="10.8" height="10.8"/>
+<rect x="72.6" y="8.6" width="10.8" height="10.8"/>
+<rect x="32.6" y="102.6" width="10.8" height="10.8"/>
+</g>
+</svg>

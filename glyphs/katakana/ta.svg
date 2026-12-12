@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="タ (ta), katakana" color="#15171A">
+<title>タ (ta), katakana</title>
+<g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2">
+<polyline points="48,10 16,56"/>
+<polyline points="34,32 94,32 80,68 36,108"/>
+<polyline points="38,58 74,76"/>
+</g>
+<g fill="currentColor">
+<rect x="42.6" y="4.6" width="10.8" height="10.8"/>
+<rect x="10.6" y="50.6" width="10.8" height="10.8"/>
+<rect x="28.6" y="26.6" width="10.8" height="10.8"/>
+<rect x="30.6" y="102.6" width="10.8" height="10.8"/>
+<rect x="32.6" y="52.6" width="10.8" height="10.8"/>
+<rect x="68.6" y="70.6" width="10.8" height="10.8"/>
+</g>
+</svg>

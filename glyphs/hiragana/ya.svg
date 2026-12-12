@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="や (ya), hiragana" color="#15171A">
+<title>や (ya), hiragana</title>
+<g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2">
+<polyline points="16,54 72,36 96,46 96,64 74,76"/>
+<polyline points="62,14 70,30"/>
+<polyline points="30,22 66,106"/>
+</g>
+<g fill="currentColor">
+<rect x="10.6" y="48.6" width="10.8" height="10.8"/>
+<rect x="68.6" y="70.6" width="10.8" height="10.8"/>
+<rect x="56.6" y="8.6" width="10.8" height="10.8"/>
+<rect x="64.6" y="24.6" width="10.8" height="10.8"/>
+<rect x="24.6" y="16.6" width="10.8" height="10.8"/>
+<rect x="60.6" y="100.6" width="10.8" height="10.8"/>
+</g>
+</svg>

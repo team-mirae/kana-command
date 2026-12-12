@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ホ (ho), katakana" color="#15171A">
+<title>ホ (ho), katakana</title>
+<g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2">
+<polyline points="14,40 106,40"/>
+<polyline points="60,10 60,98 48,108"/>
+<polyline points="36,64 18,94"/>
+<polyline points="84,64 102,94"/>
+</g>
+<g fill="currentColor">
+<rect x="8.6" y="34.6" width="10.8" height="10.8"/>
+<rect x="100.6" y="34.6" width="10.8" height="10.8"/>
+<rect x="54.6" y="4.6" width="10.8" height="10.8"/>
+<rect x="42.6" y="102.6" width="10.8" height="10.8"/>
+<rect x="30.6" y="58.6" width="10.8" height="10.8"/>
+<rect x="12.6" y="88.6" width="10.8" height="10.8"/>
+<rect x="78.6" y="58.6" width="10.8" height="10.8"/>
+<rect x="96.6" y="88.6" width="10.8" height="10.8"/>
+</g>
+</svg>

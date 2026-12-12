@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ン (n), katakana" color="#15171A">
+<title>ン (n), katakana</title>
+<g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2">
+<polyline points="20,26 44,42"/>
+<polyline points="26,102 66,80 102,32"/>
+</g>
+<g fill="currentColor">
+<rect x="14.6" y="20.6" width="10.8" height="10.8"/>
+<rect x="38.6" y="36.6" width="10.8" height="10.8"/>
+<rect x="20.6" y="96.6" width="10.8" height="10.8"/>
+<rect x="96.6" y="26.6" width="10.8" height="10.8"/>
+</g>
+</svg>

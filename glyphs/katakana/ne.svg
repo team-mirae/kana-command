@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ネ (ne), katakana" color="#15171A">
+<title>ネ (ne), katakana</title>
+<g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2">
+<polyline points="52,10 58,24"/>
+<polyline points="22,34 92,34 14,94"/>
+<polyline points="58,64 58,110"/>
+<polyline points="78,68 104,90"/>
+</g>
+<g fill="currentColor">
+<rect x="46.6" y="4.6" width="10.8" height="10.8"/>
+<rect x="52.6" y="18.6" width="10.8" height="10.8"/>
+<rect x="16.6" y="28.6" width="10.8" height="10.8"/>
+<rect x="8.6" y="88.6" width="10.8" height="10.8"/>
+<rect x="52.6" y="58.6" width="10.8" height="10.8"/>
+<rect x="52.6" y="104.6" width="10.8" height="10.8"/>
+<rect x="72.6" y="62.6" width="10.8" height="10.8"/>
+<rect x="98.6" y="84.6" width="10.8" height="10.8"/>
+</g>
+</svg>

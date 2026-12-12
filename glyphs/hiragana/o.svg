@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="お (o), hiragana" color="#15171A">
+<title>お (o), hiragana</title>
+<g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2">
+<polyline points="18,40 66,38"/>
+<polyline points="40,14 40,98 28,106 18,96 24,82 56,66 86,68 98,84 92,102 68,108"/>
+<polyline points="80,26 98,42"/>
+</g>
+<g fill="currentColor">
+<rect x="12.6" y="34.6" width="10.8" height="10.8"/>
+<rect x="60.6" y="32.6" width="10.8" height="10.8"/>
+<rect x="34.6" y="8.6" width="10.8" height="10.8"/>
+<rect x="62.6" y="102.6" width="10.8" height="10.8"/>
+<rect x="74.6" y="20.6" width="10.8" height="10.8"/>
+<rect x="92.6" y="36.6" width="10.8" height="10.8"/>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="う (u), hiragana" color="#15171A">
+<title>う (u), hiragana</title>
+<g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2">
+<polyline points="46,18 74,28"/>
+<polyline points="30,56 64,46 86,54 88,76 54,108"/>
+</g>
+<g fill="currentColor">
+<rect x="40.6" y="12.6" width="10.8" height="10.8"/>
+<rect x="68.6" y="22.6" width="10.8" height="10.8"/>
+<rect x="24.6" y="50.6" width="10.8" height="10.8"/>
+<rect x="48.6" y="102.6" width="10.8" height="10.8"/>
+</g>
+</svg>

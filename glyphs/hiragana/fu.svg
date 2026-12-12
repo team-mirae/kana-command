@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="ふ (fu), hiragana" color="#15171A">
+<title>ふ (fu), hiragana</title>
+<g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2">
+<polyline points="52,14 70,26"/>
+<polyline points="50,36 70,66 68,94 54,102"/>
+<polyline points="30,70 16,96"/>
+<polyline points="90,68 106,94"/>
+</g>
+<g fill="currentColor">
+<rect x="46.6" y="8.6" width="10.8" height="10.8"/>
+<rect x="64.6" y="20.6" width="10.8" height="10.8"/>
+<rect x="44.6" y="30.6" width="10.8" height="10.8"/>
+<rect x="48.6" y="96.6" width="10.8" height="10.8"/>
+<rect x="24.6" y="64.6" width="10.8" height="10.8"/>
+<rect x="10.6" y="90.6" width="10.8" height="10.8"/>
+<rect x="84.6" y="62.6" width="10.8" height="10.8"/>
+<rect x="100.6" y="88.6" width="10.8" height="10.8"/>
+</g>
+</svg>

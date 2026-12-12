@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="エ (e), katakana" color="#15171A">
+<title>エ (e), katakana</title>
+<g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2">
+<polyline points="26,28 94,28"/>
+<polyline points="60,28 60,98"/>
+<polyline points="14,98 106,98"/>
+</g>
+<g fill="currentColor">
+<rect x="20.6" y="22.6" width="10.8" height="10.8"/>
+<rect x="88.6" y="22.6" width="10.8" height="10.8"/>
+<rect x="54.6" y="22.6" width="10.8" height="10.8"/>
+<rect x="54.6" y="92.6" width="10.8" height="10.8"/>
+<rect x="8.6" y="92.6" width="10.8" height="10.8"/>
+<rect x="100.6" y="92.6" width="10.8" height="10.8"/>
+</g>
+</svg>

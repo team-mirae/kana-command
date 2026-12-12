@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="キ (ki), katakana" color="#15171A">
+<title>キ (ki), katakana</title>
+<g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2">
+<polyline points="20,36 98,28"/>
+<polyline points="14,68 106,60"/>
+<polyline points="50,12 66,108"/>
+</g>
+<g fill="currentColor">
+<rect x="14.6" y="30.6" width="10.8" height="10.8"/>
+<rect x="92.6" y="22.6" width="10.8" height="10.8"/>
+<rect x="8.6" y="62.6" width="10.8" height="10.8"/>
+<rect x="100.6" y="54.6" width="10.8" height="10.8"/>
+<rect x="44.6" y="6.6" width="10.8" height="10.8"/>
+<rect x="60.6" y="102.6" width="10.8" height="10.8"/>
+</g>
+</svg>
